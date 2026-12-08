@@ -2,6 +2,8 @@
 
 Лаунчер Minecraft для ПК и ноутбуков с Windows 10/11 x64. Выбирай версию, настраивай профиль и запускай игру из одного окна.
 
+**Издатель:** MrLavX by LunaStudios
+
 [Скачать LunaLauncher](https://github.com/MrLavX/LunaLauncher-Releases/releases/latest) · [Установка](#установка) · [Первый запуск](#первый-запуск) · [Обновления](#обновления)
 
 ![Главная страница LunaLauncher: профиль, загрузчик, версия и кнопка «Играть»](assets/screenshots/home.png)
